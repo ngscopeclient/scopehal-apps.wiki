@@ -6,6 +6,7 @@ This is a list of reports from users about particular scopes that they've used a
 
 | Make | Model | Version | Result | User | Date |
 | -- | -- | -- | -- | -- | -- |
+| Pico | PicoScope 6824E | [ecc525e](https://github.com/ngscopeclient/scopehal-apps/commit/ecc525e6d3440e5ef7a829472288738a765b2bc8) | OK | azonenberg | 2023-11-19 |
+| Rigol | DS1054Z | [ecc525e](https://github.com/ngscopeclient/scopehal-apps/commit/ecc525e6d3440e5ef7a829472288738a765b2bc8) | Fail | juh | Multiple hangs plus a SIGFPE |
 | Teledyne LeCroy | WaveRunner 8404M-MS | [ecc525e](https://github.com/ngscopeclient/scopehal-apps/commit/ecc525e6d3440e5ef7a829472288738a765b2bc8) | OK | azonenberg | 2023-11-19 |
 | Teledyne LeCroy | SDA 816Zi-A | [ecc525e](https://github.com/ngscopeclient/scopehal-apps/commit/ecc525e6d3440e5ef7a829472288738a765b2bc8) | OK | azonenberg | 2023-11-19 |
-| Rigol | DS1054Z | [ecc525e](https://github.com/ngscopeclient/scopehal-apps/commit/ecc525e6d3440e5ef7a829472288738a765b2bc8) | Fail | juh | Multiple hangs plus a SIGFPE |

@@ -1,1 +1,0 @@
-General notes on device-specific performance etc live here

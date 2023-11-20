@@ -4,6 +4,8 @@ Welcome to the scopehal-apps wiki!
 
 This is a list of reports from users about particular scopes that they've used and how things worked.
 
+It's not updated super often but may be helpful as a known-good baseline if you're having problems.
+
 | Make | Model | Version | Result | User | Date |
 | -- | -- | -- | -- | -- | -- |
 | Agilent | MSO6104A | [0f7fe87](https://github.com/ngscopeclient/scopehal-apps/commit/0f7fe878d00085001dcaf6676bdc4f2c9cf8b775) | OK | miek | 2023-11-19
